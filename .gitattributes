@@ -1,0 +1,6 @@
+# Overlay bytes and JARs are pinned by SHA-256; preserve them exactly on checkout.
+overlay/** -text
+*.jar -text
+*.py text eol=lf
+*.md text eol=lf
+pack.lock.json text eol=lf
