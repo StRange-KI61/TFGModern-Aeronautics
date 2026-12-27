@@ -1,0 +1,27 @@
+# Never stage generated game directories, download caches, or local prerequisites.
+local-jars/
+*.zip
+*.jar
+!bundled/*.jar
+__pycache__/
+*.pyc
+saves/
+world/
+worlds/
+logs/
+cache/
+backups/
+screenshots/
+crash-reports/
+*.log
+*.tmp
+.env*
+*.key
+*.pem
+*.p12
+*.pfx
+launcher_accounts.json
+launcher_profiles.json
+options.txt
+servers.dat*
+

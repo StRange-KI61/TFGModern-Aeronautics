@@ -1,0 +1,20 @@
+{
+  "tfg_aero_progression.stage.stone": "TFG stage: Stone Age",
+  "tfg_aero_progression.stage.metallurgy": "TFG stage: Wrought Iron Age",
+  "tfg_aero_progression.stage.bronze": "TFG stage: Bronze Age",
+  "tfg_aero_progression.stage.steam": "TFG stage: Steam Age",
+  "tfg_aero_progression.stage.steel": "TFG stage: Steel & mechanical age",
+  "tfg_aero_progression.stage.lv": "TFG stage: LV — low voltage",
+  "tfg_aero_progression.stage.mv": "TFG stage: MV — medium voltage",
+  "tfg_aero_progression.stage.hv": "TFG stage: HV — high voltage",
+  "tfg_aero_progression.stage.ev": "TFG stage: EV — extreme voltage",
+  "tfg_aero_progression.stage.iv": "TFG stage: IV — insane voltage",
+  "tfg_aero_progression.stage.processing": "TFG stage: Machine processing",
+  "tfg_aero_progression.stage.worldgen": "TFG stage: Mining or world supply",
+  "tfg_aero_progression.stage.variant": "TFG stage: Derived variant",
+  "tfg_aero_progression.stage.generated": "TFG stage: Derived variant",
+  "tfg_aero_progression.stage.technical": "TFG stage: Technical block",
+  "tfg_aero_progression.stage.creative": "TFG stage: Creative only",
+  "tfg_aero_progression.stage.retired": "TFG stage: Retired compatibility block",
+  "tfg_aero_progression.stage.unavailable": "TFG stage: No supported recipe"
+}

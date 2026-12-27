@@ -1,0 +1,20 @@
+{
+  "tfg_aero_progression.stage.stone": "Этап TFG: Каменный век",
+  "tfg_aero_progression.stage.metallurgy": "Этап TFG: Металлургия и сварочное железо",
+  "tfg_aero_progression.stage.bronze": "Этап TFG: Бронза и ранний пар",
+  "tfg_aero_progression.stage.steam": "Этап TFG: Паровой век",
+  "tfg_aero_progression.stage.steel": "Этап TFG: Сталь и механизация",
+  "tfg_aero_progression.stage.lv": "Этап TFG: LV — низкое напряжение",
+  "tfg_aero_progression.stage.mv": "Этап TFG: MV — среднее напряжение",
+  "tfg_aero_progression.stage.hv": "Этап TFG: HV — высокое напряжение",
+  "tfg_aero_progression.stage.ev": "Этап TFG: EV — высокоэнергетическая техника",
+  "tfg_aero_progression.stage.iv": "Этап TFG: IV — поздняя техника",
+  "tfg_aero_progression.stage.processing": "Этап TFG: Технологическая обработка",
+  "tfg_aero_progression.stage.worldgen": "Этап TFG: Добыча или поставка из мира",
+  "tfg_aero_progression.stage.variant": "Этап TFG: Производный вариант",
+  "tfg_aero_progression.stage.generated": "Этап TFG: Производный вариант",
+  "tfg_aero_progression.stage.technical": "Этап TFG: Служебный блок",
+  "tfg_aero_progression.stage.creative": "Этап TFG: Только творческий режим",
+  "tfg_aero_progression.stage.retired": "Этап TFG: Устаревший блок совместимости",
+  "tfg_aero_progression.stage.unavailable": "Этап TFG: Нет поддерживаемого рецепта"
+}
